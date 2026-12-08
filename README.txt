@@ -1,0 +1,5 @@
+ECO SUNERGY | Static multipage website
+Open index.html or upload all files to GitHub / Cloudflare Pages (no build command, output directory root).
+Before publishing: edit config at top of site.js with verified WhatsApp number (international digits only) and social profile URLs. Until then enquiry opens an email draft and social icons are hidden. Confirm email: profile lists info@ecosunergy.my and info@ecosunergy.com.my; site uses recurring footer address. Confirm Google Maps exact pin, certificate validity, and permission to publish partner logos. Project gallery images are not individually linked to named references because profile does not specify mapping. Product descriptions are general explanations, not confirmed model specifications. Images are extracted from supplied PDF; higher-resolution originals recommended for hero. No external stock imagery used. No server required.
+
+V2: Homepage video assets/hero.mp4, new transparent logo, revised styling, removed repeated related sections and inner-page floating enquiry. Configure verified WhatsApp and social URLs in site.js before launch.
